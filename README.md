@@ -18,7 +18,7 @@ Hello, fellow coder! 🖐️ Welcome to my GitHub profile! Reach out to me on th
  <a href="https://www.linkedin.com/in/dinesh-bhardwaj2047/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://x.com/learner_dinesh">
+  <a href="https://x.com/dinesh_2047">
     <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=X&logoColor=white" alt="X Badge"/>
   </a>
 </div>              
