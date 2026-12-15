@@ -20,8 +20,8 @@
 <a href="https://github.com/dinesh-2047/Algoryth"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Algoryth: DSA Problem Solving Platform with a focus on competitive programming and algorithmic challenges."></picture></a>
 
 <a href="https://github.com/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GitHub: @dinesh-2047"></picture></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn: Dinesh Bhardwaj"></picture></a>
-<a href="https://leetcode.com/u/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LeetCode: Knight · 2000+"></picture></a>
+<a href="https://www.linkedin.com/in/dinesh-bhardwaj2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn: Dinesh Bhardwaj"></picture></a>
+<a href="https://leetcode.com/u/dinesh2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LeetCode: Knight · 2000+"></picture></a>
 <a href="mailto:dinesh07bhardwaj@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email: dinesh07bhardwaj"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date"></picture>
