@@ -1,0 +1,55 @@
+{
+  "username": "dinesh-2047",
+  "name": "DINESH",
+  "role": "Full-stack developer · MERN & Next.js · LeetCode Knight",
+  "location": "Punjab, India",
+  "about": [
+    { "msg": "feat: Summer of Code '26 leaderboard for 5000+ contributors", "date": "now" },
+    { "msg": "feat: Caarvan driver and customer dashboards, live GPS, WhatsApp tickets", "date": "Jun 2026" },
+    { "msg": "feat: 15+ open-source projects, Hacktoberfest to GSSoC", "date": "Jan 2025" },
+    { "msg": "init: B.Tech CSE at SBBSU Jalandhar", "date": "Aug 2023" }
+  ],
+  "stack": [
+    "JavaScript", "C++", "C", "React",
+    "Next.js", "Node.js", "Express", "Tailwind CSS",
+    "MongoDB", "MySQL", "Socket.IO", "Docker",
+    "Linux", "Postman", "GitHub", "Vite"
+  ],
+  "projects": [
+    {
+      "name": "BUSLOK",
+      "url": "https://github.com/dinesh-2047/BUSLOK",
+      "desc": "Real-time bus tracking with live location, capacity updates and role-based dashboards.",
+      "language": "JavaScript",
+      "tags": ["MERN", "Socket.IO", "Leaflet"]
+    },
+    {
+      "name": "INOUT",
+      "url": "https://github.com/dinesh-2047/INOUT",
+      "desc": "College gate pass system with automatic routing and QR code exit and entry checks.",
+      "language": "JavaScript",
+      "tags": ["MERN", "QR code", "Roles"]
+    },
+    {
+      "name": "ResQNet",
+      "url": "https://github.com/dinesh-2047/ResQNet",
+      "desc": "Emergency medical equipment platform that connects people with verified donors.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "Leaflet", "MongoDB"]
+    },
+    {
+      "name": "Contributor Leaderboard",
+      "url": "https://github.com/dinesh-2047",
+      "desc": "Scoring algorithm and leaderboards for Winter and Summer of Code, tracking 5000+ people.",
+      "language": "JavaScript",
+      "tags": ["React", "Node.js", "Open source"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@dinesh-2047", "url": "https://github.com/dinesh-2047", "icon": "siGithub" },
+    { "label": "LinkedIn", "handle": "Dinesh Bhardwaj", "url": "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME", "icon": "linkedin" },
+    { "label": "LeetCode", "handle": "Knight · 2000+", "url": "https://leetcode.com/u/dinesh-2047", "icon": "siLeetcode" },
+    { "label": "Email", "handle": "dinesh07bhardwaj", "url": "mailto:dinesh07bhardwaj@gmail.com", "icon": "siGmail" }
+  ],
+  "avatar": "profile/avatar.jpg"
+}

@@ -1,81 +1,29 @@
-<div id="header" align="center">
-  <img src="https://raw.githubusercontent.com/Jay-Govind/Jay-Govind/refs/heads/main/new-Converted.gif" width="400"/>       
-</div>      
-  
-<div align="center">    
-    <h1> 
-        <img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+mono&size=25&duration=3200&color=4FC3F7&center=true&vCenter=true&width=500&lines=Hey...+I'm+Dinesh+Bhardwaj;Welcome+to+my+Github+profile!;Aspiring+DSA+and+Web+Dev+Enthusiast!;Exploring+new+tech+stacks!;Let's+code+together!" alt="Typing SVG"/> 
-    </h1>  
-</div>
-
-<h2 > <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Folded%20Hands%20Medium-Light%20Skin%20Tone.png" alt="Folded Hands Medium-Light Skin Tone" width="35" height="35" /> Get in touch :</h2>         
-
-Hello, fellow coder! 🖐️ Welcome to my GitHub profile! Reach out to me on the following platforms: <br> <br>
-<div id="badges" align = "center">
-   <a href="https://github.com/dinesh-2047">
-    <img src="https://img.shields.io/badge/Github-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
-  </a>
- <a href="https://www.linkedin.com/in/dinesh-bhardwaj2047/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://x.com/dinesh_2047">
-    <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=X&logoColor=white" alt="X Badge"/>
-  </a>
-</div>              
-
-<h2 ><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium%20Skin%20Tone.png" alt="Man Technologist Medium Skin Tone" width="35" height="40" /> About me : </h2>
-   🎓 Passionate CSE student at SBBSU, graduating in 2027, continuously upgrading my skills to excel in DSA, web development, and open-source contributions. <br><br>
-    🤝 Actively seeking networking opportunities to connect with professionals and enthusiasts alike.  <br><br>
-    🚀 Excited to collaborate, learn, and positively impact this world!  <br><br>
-    📩 Get in touch: 
-    <a href="mailto:dinesh.bhardwaj2047@gmail.com">dinesh07bhardwaj@gmail.com</a>  <br><br>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
-<h1><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30px" height="38"> Languages and Tools</h1>
-
-<table align="center">
-	<tr>
-	<td><strong>Programming Languages</strong></td>
-	<td><img height=40 src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark"></td>
-</tr>
-
-<tr>
-	<td><strong>Frontend Development</strong></td>
-	<td><img height=40 src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,express&theme=dark" ></td>
-</tr>
-
-<tr>
-	<td><strong>Developer Tools</strong></td>
-	<td><img height=40 src="https://skillicons.dev/icons?i=github,vscode,docker,mysql,mongodb&theme=dark"></td>
-</tr>
-
-</table>
-
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
-
-<h1 align="left"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Detective%20Medium%20Skin%20Tone.png" alt="Man Detective Medium Skin Tone" width="35" height="40" /> GitHub Stats </h1>
-<div align="center" width="50%">
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dinesh-2047&theme=dark&fire=FF5E5E&ring=FFB380&currStreakNum=FF5E5E" alt="Dinesh's GitHub Streak" /></p>
-</div>
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dinesh-2047&theme=github_dark" />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dinesh-2047&theme=github_dark"  />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dinesh-2047&theme=github_dark"  />
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dinesh-2047&theme=github_dark"/>
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dinesh-2047&theme=github_dark" />
-</div>
-<br>
 <div align="center">
 
-[![An image of @dinesh2047's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dinesh2047)](https://holopin.io/@dinesh2047)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="DINESH - Full-stack developer · MERN &amp; Next.js · LeetCode Knight"></picture>
 
-#### 🔍 Profile views :
-![Visitor Count](https://profile-counter.glitch.me/{dinesh-2047}/count.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, written as a git log"></picture>
 
-<div align="center">
-    <h1>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Jetbrains+mono&size=27&duration=3200&color=3E92CC&center=true&vCenter=true&width=650&lines=Data+is+everything..;Code+with+passion+,+create+with+purpose.;Commit+to+your+dreams+,+push+to+GitHub.;Craft+your+dreams+with+code.;Dream+big+,+code+effectively..." alt="Typing SVG"/>
-    </h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: JavaScript, C++, C, React, Next.js, Node.js, Express, Tailwind CSS, MongoDB, MySQL, Socket.IO, Docker, Linux, Postman, GitHub, Vite"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats as towers of blocks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages, 100 squares"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph with my longest streak lit up"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+
+<a href="https://github.com/dinesh-2047/BUSLOK"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="BUSLOK: Real-time bus tracking with live location, capacity updates and role-based dashboards."></picture></a>
+<a href="https://github.com/dinesh-2047/INOUT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="INOUT: College gate pass system with automatic routing and QR code exit and entry checks."></picture></a>
+
+<a href="https://github.com/dinesh-2047/ResQNet"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="ResQNet: Emergency medical equipment platform that connects people with verified donors."></picture></a>
+<a href="https://github.com/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Contributor Leaderboard: Scoring algorithm and leaderboards for Winter and Summer of Code, tracking 5000+ people."></picture></a>
+
+<a href="https://github.com/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GitHub: @dinesh-2047"></picture></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn: Dinesh Bhardwaj"></picture></a>
+<a href="https://leetcode.com/u/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LeetCode: Knight · 2000+"></picture></a>
+<a href="mailto:dinesh07bhardwaj@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email: dinesh07bhardwaj"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date"></picture>
+
 </div>
