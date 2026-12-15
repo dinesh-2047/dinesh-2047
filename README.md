@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="DINESH - Full-stack developer · MERN &amp; Next.js · LeetCode Knight"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="DINESH - Software Engineer"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, written as a git log"></picture>
 
@@ -17,7 +17,7 @@
 <a href="https://github.com/dinesh-2047/INOUT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="INOUT: College gate pass system with automatic routing and QR code exit and entry checks."></picture></a>
 
 <a href="https://github.com/dinesh-2047/ResQNet"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="ResQNet: Emergency medical equipment platform that connects people with verified donors."></picture></a>
-<a href="https://github.com/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Contributor Leaderboard: Scoring algorithm and leaderboards for Winter and Summer of Code, tracking 5000+ people."></picture></a>
+<a href="https://github.com/dinesh-2047/Algoryth"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Algoryth: DSA Problem Solving Platform with a focus on competitive programming and algorithmic challenges."></picture></a>
 
 <a href="https://github.com/dinesh-2047"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="GitHub: @dinesh-2047"></picture></a>
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="LinkedIn: Dinesh Bhardwaj"></picture></a>

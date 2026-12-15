@@ -98,9 +98,9 @@ const LINE_ICONS = {
   generic: 'M4 4h16v16H4z M8 9h8 M8 12.5h8 M8 16h5'
 };
 function iconFor(nameOrKey) {
-  if (SI[nameOrKey]) return { path: SI[nameOrKey].path };
+  if (SI[nameOrKey]) return { path: SI[nameOrKey].path, color: SI[nameOrKey].hex };
   const byTitle = ICONS_BY_TITLE.get(String(nameOrKey).toLowerCase());
-  if (byTitle) return { path: byTitle.path };
+  if (byTitle) return { path: byTitle.path, color: byTitle.hex };
   const line = LINE_ICONS[String(nameOrKey).toLowerCase()] || LINE_ICONS.generic;
   return { line };
 }
@@ -132,11 +132,20 @@ class Card {
     for (const ch of String(str)) this.chars.add(ch);
     this.add(`<text x="${f1(x)}" y="${f1(y)}" font-size="${size}"${weight === 700 ? ' font-weight="700"' : ''}${anchor !== 'start' ? ` text-anchor="${anchor}"` : ''} class="${this.cls(c, anim, delay)}">${esc(str)}</text>`);
   }
-  icon(key, x, y, size, { c = 'ac', anim = '', delay = 0 } = {}) {
+  icon(key, x, y, size, { c = 'ac', color = '', anim = '', delay = 0 } = {}) {
     const ic = iconFor(key); const k = size / 24;
     const cl = this.cls('', anim, delay).trim();
-    if (ic.path) this.add(`<path transform="translate(${f1(x)} ${f1(y)}) scale(${f1(k)})" d="${ic.path}" class="${c}${cl ? ' ' + cl : ''}"/>`);
-    else this.add(`<path transform="translate(${f1(x)} ${f1(y)}) scale(${f1(k)})" d="${ic.line}" class="ln${cl ? ' ' + cl : ''}" fill="none"/>`);
+    const transform = `translate(${f1(x)} ${f1(y)}) scale(${f1(k)})`;
+    if (ic.path) {
+      const hasColor = /^([0-9a-f]{6})$/i.test(color);
+      const fill = hasColor ? ` fill="#${color}"` : '';
+      const iconClass = hasColor ? '' : c;
+      this.add(`<g transform="${transform}"><path d="${ic.path}"${fill} class="${iconClass}${cl ? ' ' + cl : ''}"/></g>`);
+    }
+    else {
+      const stroke = c === 'tx' ? ` style="stroke:${this.T.tx}"` : '';
+      this.add(`<g transform="${transform}"><path d="${ic.line}" class="ln${cl ? ' ' + cl : ''}" fill="none"${stroke}/></g>`);
+    }
   }
   frame() {
     return `<rect x=".75" y=".75" width="${this.w - 1.5}" height="${this.h - 1.5}" rx="16" class="bg bd"/>`;
@@ -430,7 +439,7 @@ function stack(theme) {
     const delay = i * 0.13;
     c.add(`<g class="${c.cls('', 'flip', delay).trim()}">`);
     c.rect(x, y, tw, th, { c: 'tile', rx: 12 });
-    c.icon(name, x + tw / 2 - 22, y + 20, 44, { c: 'ac' });
+    c.icon(name, x + tw / 2 - 22, y + 20, 44, { c: 'tx', color: iconFor(name).color });
     c.text(x + tw / 2, y + th - 20, name, { size: 15, anchor: 'middle' });
     c.add('</g>');
   });
@@ -579,7 +588,7 @@ function link(theme, l, i) {
   const c = new Card('link-' + (i + 1), 300, 88, theme, { period: 12, label: `${l.label} ${l.handle}` });
   const d = i * 0.2;
   c.rect(20, 16, 56, 56, { c: 'tile', rx: 12, anim: 'pop', delay: d });
-  c.icon(l.icon, 34, 30, 28, { c: 'ac', anim: 'pop', delay: d + 0.1 });
+  c.icon(l.icon, 34, 30, 28, { c: 'tx', color: iconFor(l.icon).color, anim: 'pop', delay: d + 0.1 });
   c.text(92, 44, l.label, { size: 20, weight: 700, anim: 'fade', delay: d + 0.2 });
   c.text(92, 64, l.handle, { size: 13, c: 't2', anim: 'fade', delay: d + 0.25 });
   return c;

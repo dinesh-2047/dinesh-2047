@@ -22,7 +22,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <defs></defs>
 <rect x=".75" y=".75" width="298.5" height="86.5" rx="16" class="bg bd"/>
 <rect x="20" y="16" width="56" height="56" rx="12" class="tile pop d4"/>
-<path transform="translate(34 30) scale(1.17)" d="M4 4h16v16H4z M8 10.5V17 M8 7.2v.2 M12 17v-6.5 M12 13c0-2.6 5-3 5 0v4" class="ln pop d6" fill="none"/>
+<g transform="translate(34 30) scale(1.17)"><path d="M4 4h16v16H4z M8 10.5V17 M8 7.2v.2 M12 17v-6.5 M12 13c0-2.6 5-3 5 0v4" class="ln pop d6" fill="none" style="stroke:#FBF3EC"/></g>
 <text x="92" y="44" font-size="20" font-weight="700" class="tx fade d8">LinkedIn</text>
 <text x="92" y="64" font-size="13" class="t2 fade d9">Dinesh Bhardwaj</text>
 </svg>
