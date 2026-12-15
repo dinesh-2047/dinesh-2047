@@ -47,8 +47,8 @@
   ],
   "links": [
     { "label": "GitHub", "handle": "@dinesh-2047", "url": "https://github.com/dinesh-2047", "icon": "siGithub" },
-    { "label": "LinkedIn", "handle": "Dinesh Bhardwaj", "url": "https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME", "icon": "linkedin" },
-    { "label": "LeetCode", "handle": "Knight · 2000+", "url": "https://leetcode.com/u/dinesh-2047", "icon": "siLeetcode" },
+    { "label": "LinkedIn", "handle": "Dinesh Bhardwaj", "url": "https://www.linkedin.com/in/dinesh-bhardwaj2047", "icon": "linkedin" },
+    { "label": "LeetCode", "handle": "Knight · 2000+", "url": "https://leetcode.com/u/dinesh2047", "icon": "siLeetcode" },
     { "label": "Email", "handle": "dinesh07bhardwaj", "url": "mailto:dinesh07bhardwaj@gmail.com", "icon": "siGmail" }
   ],
   "avatar": "profile/avatar.jpg"
