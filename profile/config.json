@@ -1,13 +1,13 @@
 {
   "username": "dinesh-2047",
   "name": "DINESH",
-  "role": "Full-stack developer · MERN & Next.js · LeetCode Knight",
-  "location": "Punjab, India",
+  "role": "Software Engineer",
+  "location": "Himachal Pradesh, India",
   "about": [
-    { "msg": "feat: Summer of Code '26 leaderboard for 5000+ contributors", "date": "now" },
-    { "msg": "feat: Caarvan driver and customer dashboards, live GPS, WhatsApp tickets", "date": "Jun 2026" },
-    { "msg": "feat: 15+ open-source projects, Hacktoberfest to GSSoC", "date": "Jan 2025" },
-    { "msg": "init: B.Tech CSE at SBBSU Jalandhar", "date": "Aug 2023" }
+    { "msg": "feat: Software Development Intern", "date": "Nov 2025 - August 2026" },
+    { "msg": "feat: Software Engineer Intern", "date": "Jun - July 2026" },
+    { "msg": "init: Open Source Contributor", "date": "From Jan 2025" },
+    { "msg": "init: Competitive Programming Enthusiast", "date": "From Jan 2025" }
   ],
   "stack": [
     "JavaScript", "C++", "C", "React",
@@ -38,11 +38,11 @@
       "tags": ["Next.js", "Leaflet", "MongoDB"]
     },
     {
-      "name": "Contributor Leaderboard",
-      "url": "https://github.com/dinesh-2047",
-      "desc": "Scoring algorithm and leaderboards for Winter and Summer of Code, tracking 5000+ people.",
+      "name": "Algoryth",
+      "url": "https://github.com/dinesh-2047/Algoryth",
+      "desc": "DSA Problem Solving Platform with a focus on competitive programming and algorithmic challenges.",
       "language": "JavaScript",
-      "tags": ["React", "Node.js", "Open source"]
+      "tags": ["Next.js",  "Open source"]
     }
   ],
   "links": [
