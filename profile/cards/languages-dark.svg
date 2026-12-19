@@ -125,7 +125,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="252" y="292" width="20" height="20" rx="3" class="s1 pop d48"/>
 <rect x="318" y="86" width="18" height="18" rx="4" class="s6 fade d8"/>
 <text x="346" y="100" font-size="16" class="tx fade d8">JavaScript</text>
-<text x="594" y="100" font-size="16" text-anchor="end" class="t2 fade d8">58.8%</text>
+<text x="594" y="100" font-size="16" text-anchor="end" class="t2 fade d8">58.7%</text>
 <rect x="318" y="122" width="18" height="18" rx="4" class="s5 fade d12"/>
 <text x="346" y="136" font-size="16" class="tx fade d12">C++</text>
 <text x="594" y="136" font-size="16" text-anchor="end" class="t2 fade d12">20.0%</text>
@@ -137,7 +137,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <text x="594" y="208" font-size="16" text-anchor="end" class="t2 fade d20">7.0%</text>
 <rect x="318" y="230" width="18" height="18" rx="4" class="s2 fade d24"/>
 <text x="346" y="244" font-size="16" class="tx fade d24">HTML</text>
-<text x="594" y="244" font-size="16" text-anchor="end" class="t2 fade d24">3.0%</text>
+<text x="594" y="244" font-size="16" text-anchor="end" class="t2 fade d24">2.9%</text>
 <rect x="318" y="266" width="18" height="18" rx="4" class="s1 fade d28"/>
 <text x="346" y="280" font-size="16" class="tx fade d28">Other</text>
 <text x="594" y="280" font-size="16" text-anchor="end" class="t2 fade d28">1.0%</text>
