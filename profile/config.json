@@ -17,32 +17,46 @@
   ],
   "projects": [
     {
+      "name": "xls2api",
+      "url": "https://github.com/dinesh-2047/xls2api",
+      "desc": "Turn Excel and CSV sheets into searchable, filterable REST APIs, temporary or permanent.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "REST API", "Excel/CSV"]
+    },
+    {
+      "name": "VQueueFy",
+      "url": "https://github.com/dinesh-2047/VQueueFy",
+      "desc": "QR-based virtual queues with live positions and push alerts for walk-in services.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "Supabase", "Web Push"]
+    },
+    {
+      "name": "HEX",
+      "url": "https://github.com/dinesh-2047/HEX-Hostel-Exchange",
+      "desc": "A campus marketplace for students to trade essentials with in-person pay-after-delivery.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "MongoDB", "Cloudinary"]
+    },
+    {
       "name": "BUSLOK",
       "url": "https://github.com/dinesh-2047/BUSLOK",
-      "desc": "Real-time bus tracking with live location, capacity updates and role-based dashboards.",
+      "desc": "Live bus tracking with role-based dashboards, route management, and road alerts.",
       "language": "JavaScript",
       "tags": ["MERN", "Socket.IO", "Leaflet"]
     },
     {
-      "name": "INOUT",
-      "url": "https://github.com/dinesh-2047/INOUT",
-      "desc": "College gate pass system with automatic routing and QR code exit and entry checks.",
-      "language": "JavaScript",
-      "tags": ["MERN", "QR code", "Roles"]
-    },
-    {
-      "name": "ResQNet",
-      "url": "https://github.com/dinesh-2047/ResQNet",
-      "desc": "Emergency medical equipment platform that connects people with verified donors.",
-      "language": "JavaScript",
-      "tags": ["Next.js", "Leaflet", "MongoDB"]
-    },
-    {
       "name": "Algoryth",
       "url": "https://github.com/dinesh-2047/Algoryth",
-      "desc": "DSA Problem Solving Platform with a focus on competitive programming and algorithmic challenges.",
+      "desc": "Contest-style DSA practice with code editor, hidden tests, submissions, and ratings.",
       "language": "JavaScript",
-      "tags": ["Next.js",  "Open source"]
+      "tags": ["Next.js", "Monaco Editor", "MongoDB"]
+    },
+    {
+      "name": "Whatsappify",
+      "url": "https://github.com/dinesh-2047/Whatsappify",
+      "desc": "Read WhatsApp chat exports privately, search conversations, and export PDF or HTML.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "React", "JSZip"]
     }
   ],
   "links": [
