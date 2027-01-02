@@ -55,7 +55,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="403.6" y="196" width="46" height="15" rx="3" class="s3 drop d23"/>
 <rect x="403.6" y="177" width="46" height="15" rx="3" class="s3 drop d25"/>
 <rect x="403.6" y="158" width="46" height="15" rx="3" class="s4 drop d26"/>
-<text x="426.6" y="146" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d32">77</text>
+<text x="426.6" y="146" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d32">79</text>
 <text x="426.6" y="296" font-size="15" text-anchor="middle" class="t2">stars</text>
 <rect x="515.2" y="253" width="46" height="15" rx="3" class="s2 drop d24"/>
 <rect x="515.2" y="234" width="46" height="15" rx="3" class="s2 drop d25"/>
@@ -63,7 +63,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="515.2" y="196" width="46" height="15" rx="3" class="s3 drop d28"/>
 <rect x="515.2" y="177" width="46" height="15" rx="3" class="s3 drop d29"/>
 <rect x="515.2" y="158" width="46" height="15" rx="3" class="s4 drop d31"/>
-<text x="538.2" y="146" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d36">59</text>
+<text x="538.2" y="146" font-size="20" font-weight="700" text-anchor="middle" class="tx fade d36">60</text>
 <text x="538.2" y="296" font-size="15" text-anchor="middle" class="t2">repos</text>
 <text x="36" y="322" font-size="12" class="t2">commits, PRs, issues: last 12 months · log scale</text>
 </svg>
